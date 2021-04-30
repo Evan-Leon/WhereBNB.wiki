@@ -1,1 +1,1 @@
-Welcome to the placeholder wiki!
+Welcome to the WhereBNB wiki!
