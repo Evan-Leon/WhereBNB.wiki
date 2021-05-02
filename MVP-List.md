@@ -34,4 +34,17 @@
 * Users can click listing on the map
 * Maps will be available to all users (logged in or out)
 
+## 6.5 Reviews (1 day)
+* Logged in users can give reviews of rentals they have stayed at
+* All users can see reviews on the listing's show page
+* Listings can have multiple reviews 
+
 ## 7. Production ReadME (0.5 days)
+
+
+# BONUS
+## Saved Lists
+* Users will have the ability to save desired listings to a list
+* Users can add multiple listings to saved list
+* Users can edit saved list
+* Listings can be added or removed on click
