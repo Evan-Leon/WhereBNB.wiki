@@ -14,6 +14,9 @@
 * All users can view all listings and search listings
 * Listings will have pictures and will be shown on map
 * Each listing will have its own page
+* All listings will be shown on map
+* Users can click listings on the map
+* Maps will be available to all users
 
 ## 4. Bookings (2 days)
 * Logged in Users can make a new booking, edit an already made booking, or cancel a booking on an existing listing
@@ -28,13 +31,7 @@
 * Will auto finish users search
 * Can search by date
 
-## 6. Maps (1 day)
-* All listings will be shown on a map
-* Each listing page will show listing on map
-* Users can click listing on the map
-* Maps will be available to all users (logged in or out)
-
-## 6.5 Reviews (1 day)
+## 6 Reviews (1 day)
 * Logged in users can give reviews of rentals they have stayed at
 * All users can see reviews on the listing's show page
 * Listings can have multiple reviews 
