@@ -27,6 +27,7 @@
                 guests: 4,
                 description: "A great place to chillax",
                 bedrooms: 3,
+                listingImg: "thelisting.png",
                 longitude: 40.730610,
                 latitude: -73.935242,
                 hostId: 1
@@ -38,6 +39,7 @@
                 guests: 6,
                 description: "A great place to freeze and chill",
                 bedrooms: 4,
+                listingImg: "housepic.png",
                 longitude: 69.6354163,
                 latitude: -42.1736914,
                 hostId: 2
