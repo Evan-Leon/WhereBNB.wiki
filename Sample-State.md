@@ -3,20 +3,20 @@
   entities: {
        users: {
        		15: {
-       			 id: 15,
-       			 email: "beds@house.com",
-       			 firstName: "Bob",
-       			 lastName: "Housington",
-       			 birthdate: 06-06-1966,
-       			 createdAt: 04-04-2021
+       		      id: 15,
+       		      email: "beds@house.com",
+       		      firstName: "Bob",
+       		      lastName: "Housington",
+       		      birthdate: 06-06-1966,
+       		      createdAt: 04-04-2021
        		},
        		19: {
-       			 id: 19,
-       			 email: "sleep@myhouse.com",
-       			 firstName: "Patty",
-       			 lastName: "O'Furniture",
-       			 birthdate: 07-25-1969,
-       			 createdAt: 02-04-2019
+       		     id: 19,
+       		     email: "sleep@myhouse.com",
+       		     firstName: "Patty",
+       		     lastName: "O'Furniture",
+       		     birthdate: 07-25-1969,
+       		     createdAt: 02-04-2019
        		},
         }
       listings: {
@@ -62,15 +62,15 @@
 	},
 
   ui: {
-  	   modal: "signup"
+  	modal: "signup"
   },
   session: {
-  		currentUserId: 15
+  	     currentUserId: 15
   },
   errors: {
-   		 login: ["Something went wrong, check username and password and try again"],
-   		 listingForm: ["Wasn't able to post the listing, check your info and try again!"]
-   		 bookingForm: ["Couldn't book that for you, try again"]
+   	    login: ["Something went wrong, check username and password and try again"],
+            listingForm: ["Wasn't able to post the listing, check your info and try again!"]
+   	    bookingForm: ["Couldn't book that for you, try again"]
 
   }
 }
