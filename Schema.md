@@ -4,14 +4,15 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `email`           | string    | not null, indexed, unique      |
-| `name`            | string    | not null, indexed              |
+| `first_name`      | string    | not null, indexed              |
+| `last_name`       | string    | not null, indexed              |
+| `birthdate`       | date      | not null                       |
 | `password_digest` | string    | not null                       |
 | `session_token`   | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `email, unique: true`
-+ index on `name`
 + index on `session_token, unique: true`
 
 ## `listings`
@@ -19,21 +20,26 @@
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `title`           | text      | not null, limit: 280              |
+| `price`           | float     | not null                          |
+| `guests`          | integer   | not null                          |
 | `description`     | text      | not null                          |
-| `location`        | string    | not null, indexed                 |
+| `bedrooms`        | integer   | not null                          |
+| `longitude`       | float     | not null                          |
+| `latitude`        | float     | not null                          |
 | `host_id`         | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
 + index on `host_id`
 + `host_id` references `users`
-+ index on `location`
+
 
 ## `bookings`
 | column name       | data type | details                           |
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
-| `dates`           | date      | not null, indexed                 |
+| `check_in`        | date      | not null                          |
+| `check_out`       | date      | not null                          |
 | `guest_id`        | integer   | not null, indexed, foreign key    |
 | `listing_id`      | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
@@ -70,14 +76,30 @@
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `list_title`      | text      | not null, limit: 280              |
+| `user_id`         | integer   | not null, indexed, foreign key    |
 | `listing_id`      | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
 + index on `listing_id`
 + `listing_id` references `listings`
++ index on `user_id` 
++ `user_id` references `users`
+
+## `saved_lists_joins`
+| column name       | data type | details                           |
+|:------------------|:---------:|:----------------------------------|
+| `id`              | integer   | not null                          |
+| `saved_list_id`   | integer   | not null, indexed, foreign key    |
+| `listing_id`      | integer   | not null, indexed, foreign key    |
+| `created_at`      | datetime  | not null                          |
+| `updated_at`      | datetime  | not null                          |
 
 
++ index on `saved_list_id` 
++ `saved_list_id` references `saved_lists`
++ index on `listing_id`
++ `listing_id` references `listings`
 
 
 
