@@ -20,7 +20,7 @@
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `title`           | text      | not null, limit: 280              |
-| `price`           | float     | not null                          |
+| `price`           | integer   | not null                          |
 | `guests`          | integer   | not null                          |
 | `description`     | text      | not null                          |
 | `bedrooms`        | integer   | not null                          |
