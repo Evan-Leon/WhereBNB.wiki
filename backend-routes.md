@@ -8,7 +8,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `listings`
-* `GET /api/listings - returns listings (filtered by `data`/`params`)
+* `GET /api/listings` - returns listings (filtered by `data`/`params`)
 * `GET /api/listings/:id` - returns a listing
 * `POST /api/listings` - create a listing
 * `PATCH /api/listings/:id` - edit a listing
