@@ -4,6 +4,9 @@
 ## API Endpoints
 ### `users`
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - edit user information
+Notes:
+
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
@@ -13,6 +16,7 @@
 * `POST /api/listings` - create a listing
 * `PATCH /api/listings/:id` - edit a listing
 * `DELETE /api/listings/:id` - remove a listing
+* `GET /api/listings/search` - custom route for searching listings
 ### `bookings`
 * `GET /api/bookings` - show bookings for current_user
 * `GET /api/bookings/:id` - show booking for current_user
