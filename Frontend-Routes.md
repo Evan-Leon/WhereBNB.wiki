@@ -11,12 +11,12 @@ The following routes will be found in the `App` Component. `App` will also rende
 ## Either:
 * `/`
   * `HomePage`
-* `/listings/:listingId
+* `/listings/:listingId`
   * `ListingBanner`
   * `ListingDetails`
   * `ReviewDetails`
 * `/search`
-  * ResultsTab
+  * `ResultsTab`
 
 
 ## Modals:
