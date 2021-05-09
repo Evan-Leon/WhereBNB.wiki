@@ -19,7 +19,7 @@ The following routes will be found in the `App` Component. `App` will also rende
   * `ResultsTab`
 
 ## If logged in:
-* `bookings/:bookingId`
+* `/bookings/:bookingId`
   * `ListingBanner`
   * `ListingDetails`
   * `BookingDetails`
