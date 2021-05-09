@@ -18,6 +18,12 @@ The following routes will be found in the `App` Component. `App` will also rende
 * `/search`
   * `ResultsTab`
 
+## If logged in:
+* `bookings/:bookingId`
+  * `ListingBanner`
+  * `ListingDetails`
+  * `BookingDetails`
+
 
 ## Modals:
 * signup
