@@ -10,6 +10,7 @@ The following routes will be found in the `App` Component. `App` will also rende
 * Note: the user will still have access to home page and all listings, will not have access to bookings or reviews
 ## Either:
 * `/`
+  * `NavBar`
   * `HomePage`
 * `/listings/:listingId`
   * `ListingBanner`
