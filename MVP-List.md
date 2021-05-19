@@ -31,7 +31,7 @@
 * Will auto finish users search
 * Can search by date
 
-## 6 Reviews (1 day)
+## 6. Reviews (1 day)
 * Logged in users can give reviews of rentals they have stayed at
 * All users can see reviews on the listing's show page
 * Listings can have multiple reviews 
